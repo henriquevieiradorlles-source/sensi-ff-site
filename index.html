@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sensi Pro FF - Meta 2026</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 25px;
+  background: #111;
+  box-shadow: 0 0 15px #000;
+}
+
+header h1 {
+  color: #00ff88;
+  font-size: 28px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 0 15px rgba(0,255,136,0.2);
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #00ff88;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00cc6a;
+}
+
+.result {
+  margin-top: 15px;
+  padding: 15px;
+  background: #0f0f0f;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.ad-box {
+  margin: 20px auto;
+  padding: 20px;
+  background: #222;
+  border-radius: 10px;
+  max-width: 400px;
+  color: #aaa;
+}
+
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  font-size: 12px;
+  color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🔥 Sensi Pro FF - Meta 2026</h1>
+  <p>Feito para players estilo Nobru</p>
+</header>
+
+<div class="container">
+
+  <!-- AD AREA -->
+  <div class="ad-box">
+    Espaço para anúncio (AdSense / Monetização)
+  </div>
+
+  <div class="card">
+
+    <input id="nome" placeholder="Seu nome ou nick">
+
+    <select id="estilo">
+      <option value="controle">Controle Preciso</option>
+      <option value="rush">Rushador Insano</option>
+      <option value="pro">Pro Player (Nobru Style)</option>
+    </select>
+
+    <button onclick="gerar()">GERAR SENSI 🔥</button>
+
+    <div class="result" id="resultado">Sua sensibilidade aparecerá aqui</div>
+
+    <button onclick="copiar()">COPIAR SENSI 📋</button>
+
+  </div>
+
+  <!-- AD AREA -->
+  <div class="ad-box">
+    Espaço para anúncio 2 (banner)
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Sensi Pro FF - Todos os direitos reservados
+</footer>
+
+<script>
+
+let sensiFinal = "";
+
+function gerar() {
+  let estilo = document.getElementById("estilo").value;
+
+  let sensi = {
+    controle: "Geral 85 / Red Dot 75 / 2x 70 / 4x 60 / OAW 50",
+    rush: "Geral 120 / Red Dot 110 / 2x 105 / 4x 100 / OAW 90",
+    pro: "Geral 160 / Red Dot 150 / 2x 145 / 4x 140 / OAW 130"
+  };
+
+  sensiFinal = sensi[estilo];
+
+  document.getElementById("resultado").innerText =
+    "🔥 Sua Sensi: " + sensiFinal;
+}
+
+function copiar() {
+  navigator.clipboard.writeText(sensiFinal);
+  alert("Sensi copiada!");
+}
+
+</script>
+
+</body>
+</html>
